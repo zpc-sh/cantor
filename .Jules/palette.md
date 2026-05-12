@@ -1,0 +1,3 @@
+## 2024-05-12 - Explicit Keyboard Navigation Hints
+**Learning:** Terminal User Interfaces without explicit quit instructions leave users feeling trapped, an accessibility issue particularly for those using screen readers or keyboard navigation exclusively. The hint must be clearly separated from the active visual style area.
+**Action:** Always add visible keyboard shortcut hints (like "Press q or ctrl+c to quit") to TUI screens. Render and compose distinct styles separately (e.g. using lipgloss.JoinVertical) instead of generic string concatenation to ensure the hint remains legible without inheriting main display styling.
