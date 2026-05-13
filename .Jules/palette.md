@@ -1,0 +1,3 @@
+## 2025-05-13 - TUI Keyboard Traps
+**Learning:** Users often feel trapped in full-screen terminal applications (TUIs) when there is no persistent visible indicator of how to exit. Relying on documentation or tribal knowledge for basic navigation is an accessibility failure. Additionally, combining styles via string concatenation in `lipgloss` causes unintended style bleeding.
+**Action:** Always provide explicit, persistently visible keyboard shortcut hints (e.g., 'Press q or ctrl+c to quit') in TUI main views. Always use layout functions like `lipgloss.JoinVertical` to combine styled text components instead of standard string concatenation.
