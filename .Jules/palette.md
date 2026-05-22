@@ -1,0 +1,3 @@
+## 2024-05-24 - Interactive Component Shortcut Visibility
+**Learning:** Users can feel trapped in full-screen TUI apps when standard exit shortcuts aren't explicitly visible, even if standard keybindings like 'q' or 'ctrl+c' are implemented.
+**Action:** Always render explicit keyboard shortcuts (e.g., "Press q or ctrl+c to quit") combined safely with `lipgloss.JoinVertical` to preserve distinct styling.
