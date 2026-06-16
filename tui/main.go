@@ -63,7 +63,11 @@ func (m model) View() string {
 	content := fmt.Sprintf("CANTOR ACTUATION CONSOLE | Ticks: %d\n", m.ticks)
 	content += "|||||:::||::::::::::||:::::|::::::||||" // placeholder visualizer
 
-	return style.Render(content)
+	hintStyle := lipgloss.NewStyle().
+		Foreground(lipgloss.Color("#CCCCCC")).
+		Padding(1)
+
+	return lipgloss.JoinVertical(lipgloss.Center, style.Render(content), hintStyle.Render("Press q or ctrl+c to quit"))
 }
 
 func main() {
