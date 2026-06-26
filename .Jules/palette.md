@@ -1,0 +1,3 @@
+## 2026-06-26 - Keyboard Shortcut Hints in TUI
+**Learning:** Terminal User Interfaces without explicit quit instructions cause user anxiety, as terminal users often feel "trapped" if standard Ctrl+C or Escape behavior isn't clearly advertised. Lipgloss styles can leak if concatenated with standard strings, so explicit `lipgloss.JoinVertical` layouts are required to cleanly separate the main app styles from accessibility hints.
+**Action:** Always append explicit keyboard shortcut hints (e.g., 'Press q or ctrl+c to quit') using `lipgloss.JoinVertical` in TUI views to ensure users feel in control and styles remain isolated.
