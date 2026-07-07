@@ -1,0 +1,3 @@
+## 2024-07-07 - Add Keyboard Shortcut Hints to TUI
+**Learning:** Users can feel trapped in full-screen terminal interfaces if the exit commands aren't explicitly visible. Standard signals like ctrl+c might not be obvious to all users depending on their context.
+**Action:** Always include a subtle but visible help text (e.g., 'Press q or ctrl+c to quit') in Bubble Tea applications, using horizontal padding instead of vertical padding to prevent unintended scrolling.
